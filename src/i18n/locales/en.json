@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "HOME",
+    "story": "STORY",
+    "features": "FEATURES",
+    "characters": "CHARACTERS",
+    "world": "WORLD",
+    "media": "MEDIA",
+    "wishlist": "WISHLIST"
+  },
+  "hero": {
+    "title": "A NOIR MYSTERY",
+    "subtitle": "IN THE HEART OF THE AMAZON",
+    "description": "A narrative investigation game set in a reimagined Belém of 1943, where Brazilian folklore, memory, and conspiracy drift through shadowed rivers.",
+    "wishlist": "WISHLIST ON STEAM",
+    "trailer": "WATCH TRAILER",
+    "scroll": "SCROLL TO INVESTIGATE"
+  },
+  "detective": {
+    "title": "THE DETECTIVE",
+    "subtitle": "Half myth. Half investigator. Entirely pink.",
+    "description": "Detective Boto navigates the dual worlds of humans and legends. Beneath the fedora lies an ancient force, bound to the rivers, seeking truth where the law cannot reach."
+  },
+  "case": {
+    "title": "THE CASE",
+    "headline": "Legends are disappearing.",
+    "description": "In 1943 Belém, Detective Boto follows a trail of clues through markets, rivers, forgotten bars, and memories that refuse to remain buried.",
+    "button": "EXAMINE THE EVIDENCE"
+  },
+  "gameplay": {
+    "title": "HOW YOU INVESTIGATE",
+    "subtitle": "Observe, question, and decide. Every choice leaves a mark.",
+    "explore_title": "EXPLORE",
+    "explore_desc": "Move through atmospheric streets, piers, bars, and markets.",
+    "collect_title": "COLLECT EVIDENCE",
+    "collect_desc": "Gather clues and connect hidden details.",
+    "interrogate_title": "INTERROGATE",
+    "interrogate_desc": "Question suspects and uncover contradictions.",
+    "choose_title": "CHOOSE",
+    "choose_desc": "Make decisions that shape the investigation."
+  },
+  "forms": {
+    "title": "THE THREE FORMS OF BOTO",
+    "subtitle": "Shift between myth, instinct, and identity.",
+    "boto_title": "BOTO FORM",
+    "boto_1": "Swim through hidden waterways",
+    "boto_2": "Sense secrets beneath the surface",
+    "boto_3": "Reach places no one else can",
+    "hybrid_title": "HYBRID FORM",
+    "hybrid_1": "Blend instinct with investigation",
+    "hybrid_2": "Use enhanced perception",
+    "hybrid_3": "Move between worlds",
+    "human_title": "HUMAN FORM",
+    "human_1": "Interrogate suspects",
+    "human_2": "Infiltrate human spaces",
+    "human_3": "Gather clues unnoticed"
+  },
+  "suspects": {
+    "iara_title": "IARA",
+    "iara_sub": "The River Enchantress",
+    "iara_desc": "Iara is a magnetic singer inspired by Amazonian legend, whose captivating voice and elusive nature conceal secrets that could reshape Detective Boto's investigation."
+  },
+  "gallery": {
+    "title": "GALLERY",
+    "subtitle": "A glimpse into the world of Detetive Boto"
+  },
+  "cta": {
+    "text": "WHERE BRAZILIAN FOLKLORE BECOMES MYSTERY, INVESTIGATION, AND MEMORY."
+  },
+  "footer": {
+    "rights": "© 2026 Ludus Studio. All rights reserved.",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookies"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Detetive Boto — Investigador Particular",
+  "description": "A noir mystery game in the heart of the Amazon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

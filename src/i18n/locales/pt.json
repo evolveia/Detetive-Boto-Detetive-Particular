@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "INÍCIO",
+    "story": "HISTÓRIA",
+    "features": "RECURSOS",
+    "characters": "PERSONAGENS",
+    "world": "MUNDO",
+    "media": "MÍDIA",
+    "wishlist": "LISTA DE DESEJOS"
+  },
+  "hero": {
+    "title": "UM MISTÉRIO NOIR",
+    "subtitle": "NO CORAÇÃO DA AMAZÔNIA",
+    "description": "Um jogo de investigação narrativa ambientado em uma Belém reimaginada de 1943, onde o folclore brasileiro, a memória e a conspiração vagam por rios sombrios.",
+    "wishlist": "ADICIONAR NA STEAM",
+    "trailer": "VER TRAILER",
+    "scroll": "ROLE PARA INVESTIGAR"
+  },
+  "detective": {
+    "title": "O DETETIVE",
+    "subtitle": "Metade mito. Metade investigador. Totalmente rosa.",
+    "description": "O Detetive Boto navega pelos mundos duplos dos humanos e das lendas. Sob o chapéu fedora repousa uma força antiga, ligada aos rios, buscando a verdade onde a lei não alcança."
+  },
+  "case": {
+    "title": "O CASO",
+    "headline": "As lendas estão desaparecendo.",
+    "description": "Na Belém de 1943, o Detetive Boto segue um rastro de pistas através de mercados, rios, bares esquecidos e memórias que se recusam a permanecer enterradas.",
+    "button": "EXAMINAR AS EVIDÊNCIAS"
+  },
+  "gameplay": {
+    "title": "COMO VOCÊ INVESTIGA",
+    "subtitle": "Observe, questione e decida. Cada escolha deixa uma marca.",
+    "explore_title": "EXPLORE",
+    "explore_desc": "Mova-se por ruas atmosféricas, cais, bares e mercados.",
+    "collect_title": "COLETE EVIDÊNCIAS",
+    "collect_desc": "Reúna pistas e conecte detalhes ocultos.",
+    "interrogate_title": "INTERROGUE",
+    "interrogate_desc": "Questione suspeitos e descubra contradições.",
+    "choose_title": "ESCOLHA",
+    "choose_desc": "Tome decisões que moldam a investigação."
+  },
+  "forms": {
+    "title": "AS TRÊS FORMAS DO BOTO",
+    "subtitle": "Alterne entre mito, instinto e identidade.",
+    "boto_title": "FORMA BOTO",
+    "boto_1": "Nade por caminhos de água ocultos",
+    "boto_2": "Sinta segredos sob a superfície",
+    "boto_3": "Alcance lugares que ninguém mais pode",
+    "hybrid_title": "FORMA HÍBRIDA",
+    "hybrid_1": "Misture instinto com investigação",
+    "hybrid_2": "Use percepção aprimorada",
+    "hybrid_3": "Mova-se entre mundos",
+    "human_title": "FORMA HUMANA",
+    "human_1": "Interrogue suspeitos",
+    "human_2": "Infiltre-se em espaços humanos",
+    "human_3": "Reúna pistas sem ser notado"
+  },
+  "suspects": {
+    "iara_title": "IARA",
+    "iara_sub": "A Encantadora do Rio",
+    "iara_desc": "Iara é uma cantora magnética inspirada na lenda amazônica, cuja voz cativante e natureza indescritível escondem segredos que podem remodelar a investigação do Detetive Boto."
+  },
+  "gallery": {
+    "title": "GALERIA",
+    "subtitle": "Um vislumbre do mundo de Detetive Boto"
+  },
+  "cta": {
+    "text": "ONDE O FOLCLORE BRASILEIRO SE TORNA MISTÉRIO, INVESTIGAÇÃO E MEMÓRIA."
+  },
+  "footer": {
+    "rights": "© 2026 Ludus Studio. Todos os direitos reservados.",
+    "terms": "Termos de Uso",
+    "privacy": "Política de Privacidade",
+    "cookies": "Cookies"
+  }
+}

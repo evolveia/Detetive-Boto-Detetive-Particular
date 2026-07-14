@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cinzel:wght@400;500;600;700;800;900&family=Grenze:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Stint+Ultra+Condensed&family=Sancreek&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-noir-black: #090705;
+  --color-noir-brown: #1A120F;
+  --color-noir-chocolate: #231815;
+  --color-noir-sepia: #3A2B23;
+  --color-noir-bronze: #7D5C3A;
+  --color-noir-gold: #B89052;
+  --color-noir-paper: #D9C6A4;
+  --color-noir-ivory: #EFE4D0;
+  --color-noir-pink: #B16B63;
+  --color-noir-burgundy: #6B2E2A;
+
+  --font-cinzel-dec: 'Stint Ultra Condensed', serif;
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-lora: 'Lora', serif;
+  --font-cinzel: 'Cinzel', serif;
+  --font-stint: 'Stint Ultra Condensed', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-noir-black text-noir-paper font-cormorant;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-cinzel-dec text-noir-ivory tracking-wide uppercase;
+    filter: url(#wood-type-wear);
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.9), 2px 2px 3px rgba(0, 0, 0, 0.5);
+  }
+  
+  p {
+    @apply text-lg leading-relaxed;
+  }
+
+  ::selection {
+    @apply bg-noir-gold text-noir-black;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-noir-black border-l border-noir-brown;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-noir-bronze rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-noir-gold;
+}
+
+/* Utilities for noise and cinematic effects */
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.text-glow {
+  text-shadow: 0 0 15px rgba(184, 144, 82, 0.4);
+}
+
+.border-ornament {
+  position: relative;
+}
+
+.border-ornament::before,
+.border-ornament::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--color-noir-gold);
+  opacity: 0.5;
+}
+
+.border-ornament::before {
+  top: -6px;
+  left: -6px;
+}
+
+.border-ornament::after {
+  bottom: -6px;
+  right: -6px;
+}
