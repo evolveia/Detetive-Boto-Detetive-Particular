@@ -8,7 +8,7 @@ import pt from './locales/pt.json';
 // Spanish
 import es from './locales/es.json';
 
-const savedLanguage = localStorage.getItem('i18nextLng') || 'en';
+const savedLanguage = localStorage.getItem('i18nextLng') || 'pt';
 
 i18n
   .use(initReactI18next)
@@ -19,7 +19,7 @@ i18n
       es: { translation: es }
     },
     lng: savedLanguage,
-    fallbackLng: 'en',
+    fallbackLng: 'pt',
     interpolation: {
       escapeValue: false 
     }

@@ -12,21 +12,21 @@ export function FormsOfBoto() {
       title: t('forms.boto_title'),
       icon: <Waves className="w-6 h-6 text-noir-gold" />,
       bullets: [t('forms.boto_1'), t('forms.boto_2'), t('forms.boto_3')],
-      img: getDriveImageUrl('1PrZF1qZZGcclDJRLirwOgCWt5vXWOglx')
+      img: getDriveImageUrl('1vkCUHrjaYbTsFdisbdoYctmbufK_ZqsW')
     },
     {
       id: 'hybrid',
       title: t('forms.hybrid_title'),
       icon: <Eye className="w-6 h-6 text-noir-gold" />,
       bullets: [t('forms.hybrid_1'), t('forms.hybrid_2'), t('forms.hybrid_3')],
-      img: getDriveImageUrl('1tnjm3OUveN7EICTHkbSFxq_aA525241a')
+      img: getDriveImageUrl('1Ge7GpttT9X_M8rZHOkIAbnwuCNwfzItd')
     },
     {
       id: 'human',
       title: t('forms.human_title'),
       icon: <UserCircle2 className="w-6 h-6 text-noir-gold" />,
       bullets: [t('forms.human_1'), t('forms.human_2'), t('forms.human_3')],
-      img: getDriveImageUrl('1xSxJ_lK-GPoR8J7Yhg3J3D5otE-qInL0')
+      img: getDriveImageUrl('1Ulr9tw-XgAMYK1RgTXcv51gctvxoIwqA')
     }
   ];
 

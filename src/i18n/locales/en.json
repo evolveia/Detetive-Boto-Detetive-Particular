@@ -58,7 +58,16 @@
   "suspects": {
     "iara_title": "IARA",
     "iara_sub": "The River Enchantress",
-    "iara_desc": "Iara is a magnetic singer inspired by Amazonian legend, whose captivating voice and elusive nature conceal secrets that could reshape Detective Boto's investigation."
+    "iara_desc": "A magnetic singer inspired by Amazonian legend, whose captivating voice and elusive nature conceal secrets that could reshape Detective Boto's investigation.",
+    "caipora_title": "CAIPORA",
+    "caipora_sub": "Guardian of the Wilds",
+    "caipora_desc": "A cunning entity and protector of forest creatures. Knows the hidden creek paths and deeply distrusts anyone disturbing the natural balance of the jungle.",
+    "negro_title": "NEGRO D'ÁGUA",
+    "negro_sub": "Watcher of the Deep",
+    "negro_desc": "A mysterious creature lurking in the riverbeds. He controls fish shoals, capsizes boats, and guards submerged mysteries that humans were never meant to find.",
+    "garrafa_title": "PÉ DE GARRAFA",
+    "garrafa_sub": "Shadow of the Forest",
+    "garrafa_desc": "An enigmatic creature leaving an unmistakable track. Its terrifying howl echoes in the dark, paralyzing anyone daring to trespass into forbidden territories."
   },
   "gallery": {
     "title": "GALLERY",

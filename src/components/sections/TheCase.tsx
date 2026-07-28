@@ -6,8 +6,8 @@ import { getDriveImageUrl } from '../../lib/utils';
 export function TheCase() {
   const { t } = useTranslation();
   
-  // Using one of the backgrounds as the board
-  const BOARD_BG = getDriveImageUrl('1biBGIJ79U2mLSwz_P9QnXYXuJb04WdT_');
+  // Using the case image for the evidence board
+  const BOARD_BG = getDriveImageUrl('13WhZeX7PceCFnbZ0R2-UbXG55wJn1lyy');
   const IARA_IMG = getDriveImageUrl('1c3jpcHOfcx4Yw6teZHepNxRqoIszLX5O');
 
   return (

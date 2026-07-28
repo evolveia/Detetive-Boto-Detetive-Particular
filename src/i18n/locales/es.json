@@ -58,7 +58,16 @@
   "suspects": {
     "iara_title": "IARA",
     "iara_sub": "La Encantadora del Río",
-    "iara_desc": "Iara es una cantante magnética inspirada en la leyenda amazónica, cuya voz cautivadora y naturaleza esquiva ocultan secretos que podrían remodelar la investigación del Detective Boto."
+    "iara_desc": "Una cantante magnética inspirada en la leyenda amazónica, cuya voz cautivadora y naturaleza esquiva ocultan secretos que podrían cambiar la investigación del Detective Boto.",
+    "caipora_title": "CAIPORA",
+    "caipora_sub": "El Guardián de la Selva",
+    "caipora_desc": "Entidad astuta y protectora de los animales y la selva profunda. Conoce los atajos ocultos de los ríos y desconfía de quienes perturban el equilibrio natural.",
+    "negro_title": "NEGRO D'ÁGUA",
+    "negro_sub": "El Guardián de las Profundidades",
+    "negro_desc": "Ser misterioso que habita el lecho de los ríos amazónicos. Controla los bancos de peces, vuelca embarcaciones y custodia secretos sumergidos.",
+    "garrafa_title": "PÉ DE GARRAFA",
+    "garrafa_sub": "La Sombra del Bosque",
+    "garrafa_desc": "Criatura enigmática de huella inconfundible. Su aullido aterrador resuena en la oscuridad, paralizando a quienes se aventuran en dominios prohibidos."
   },
   "gallery": {
     "title": "GALERÍA",

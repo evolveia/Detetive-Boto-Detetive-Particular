@@ -25,9 +25,10 @@ export function Suspects() {
     emblaApi.on('reInit', onSelect);
   }, [emblaApi, onSelect]);
 
-  const IARA_IMG = getDriveImageUrl('1PrZF1qZZGcclDJRLirwOgCWt5vXWOglx');
-  const BARQUEIRO_IMG = getDriveImageUrl('1tnjm3OUveN7EICTHkbSFxq_aA525241a');
-  const COMERCIANTE_IMG = getDriveImageUrl('1MFl7k-T5Gvh0gZ5H-YPlKoHVaEuFpEyX');
+  const IARA_IMG = getDriveImageUrl('12JxzK_cpB_Sm43Znt_1934rVVBC9aVsJ');
+  const CAIPORA_IMG = getDriveImageUrl('1IvaEhlGPNdk1C-I394w6PBSrKQhH7UIn');
+  const NEGRO_IMG = getDriveImageUrl('1Jo4socsRaotDXlXYIU155vIJp_4PlhUa');
+  const GARRAFA_IMG = getDriveImageUrl('1e1goF0azTX75KFfrN1Z3HzAtmLzI8Eje');
 
   const suspects = [
     {
@@ -39,20 +40,28 @@ export function Suspects() {
       thumbnail: IARA_IMG
     },
     {
-      id: 'barqueiro',
-      name: 'BARQUEIRO',
-      role: 'Shady Informant',
-      desc: 'A mysterious figure navigating the dark waters, holding secrets of the disappeared.',
-      img: BARQUEIRO_IMG,
-      thumbnail: BARQUEIRO_IMG
+      id: 'caipora',
+      name: t('suspects.caipora_title'),
+      role: t('suspects.caipora_sub'),
+      desc: t('suspects.caipora_desc'),
+      img: CAIPORA_IMG,
+      thumbnail: CAIPORA_IMG
     },
     {
-      id: 'comerciante',
-      name: 'COMERCIANTE',
-      role: 'Market Proprietor',
-      desc: 'Knows everyone and everything that passes through Ver-o-Peso, but speaks only for a price.',
-      img: COMERCIANTE_IMG,
-      thumbnail: COMERCIANTE_IMG
+      id: 'negro',
+      name: t('suspects.negro_title'),
+      role: t('suspects.negro_sub'),
+      desc: t('suspects.negro_desc'),
+      img: NEGRO_IMG,
+      thumbnail: NEGRO_IMG
+    },
+    {
+      id: 'garrafa',
+      name: t('suspects.garrafa_title'),
+      role: t('suspects.garrafa_sub'),
+      desc: t('suspects.garrafa_desc'),
+      img: GARRAFA_IMG,
+      thumbnail: GARRAFA_IMG
     }
   ];
 
