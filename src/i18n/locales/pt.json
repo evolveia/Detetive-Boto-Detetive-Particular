@@ -28,6 +28,7 @@
     "button": "EXAMINAR AS EVIDÊNCIAS"
   },
   "gameplay": {
+    "tag": "MECÂNICAS DE JOGO",
     "title": "COMO VOCÊ INVESTIGA",
     "subtitle": "Observe, questione e decida. Cada escolha deixa uma marca.",
     "explore_title": "EXPLORE",
@@ -74,12 +75,65 @@
     "subtitle": "Um vislumbre do mundo de Detetive Boto"
   },
   "cta": {
-    "text": "ONDE O FOLCLORE BRASILEIRO SE TORNA MISTÉRIO, INVESTIGAÇÃO E MEMÓRIA."
+    "text": "ONDE O FOLCLORE BRASILEIRO SE TORNA MISTÉRIO, INVESTIGAÇÃO E MEMÓRIA.",
+    "subtext": "Siga a investigação no coração de Belém."
   },
   "footer": {
     "rights": "© 2026 Ludus Studio. Todos os direitos reservados.",
     "terms": "Termos de Uso",
     "privacy": "Política de Privacidade",
     "cookies": "Cookies"
+  },
+  "legal": {
+    "back": "Voltar à Página Principal",
+    "dossier": "DOSSIÊ JURÍDICO",
+    "return": "Retornar à Investigação"
+  },
+  "terms_page": {
+    "title": "TERMOS DE USO",
+    "welcome": "Bem-vindo ao dossiê digital de Detetive Boto. Estes Termos de Uso regem seu acesso e uso deste arquivo interativo de caso, o site oficial e as propriedades multimídia relacionadas fornecidas pela Ludus Studio. Ao acessar este banco de dados, você concorda em cumprir estes termos.",
+    "s1_title": "1. LICENÇA E PROPRIEDADE INTELECTUAL",
+    "s1_desc": "Todos os materiais contidos neste dossiê — incluindo código, elementos narrativos, personagens (como Detetive Boto, Iara e outros), recursos artísticos, música, layouts de interface e representações histórico-mitológicas da Belém de 1943 — são propriedade intelectual exclusiva da Ludus Studio. É concedida a você uma licença limitada, não exclusiva e intransferível para acessar e visualizar esses recursos para entretenimento pessoal e não comercial.",
+    "s2_title": "2. DECORO DA INVESTIGAÇÃO E USO ACEITÁVEL",
+    "s2_desc": "Você é convidado a examinar pistas, ler dossiês e explorar nossos arquivos multimídia. No entanto, qualquer tentativa de fazer engenharia reversa, descompilar, extrair dados ou modificar o código, ou explorar maliciosamente a interface do site é estritamente proibida. Esperamos que todos os investigadores tratem o folclore e o contexto histórico com respeito.",
+    "s3_title": "3. PLATAFORMAS DE TERCEIROS E LISTAS DE DESEJOS",
+    "s3_desc": "Nosso site fornece links para lojas externas, especificamente a Steam. Compras, adições à lista de desejos e transações estão sujeitas aos respectivos termos e políticas de privacidade dessas plataformas de terceiros. A Ludus Studio não processa pagamentos nem gerencia credenciais de lojas externas neste site.",
+    "s4_title": "4. LIMITAÇÃO DE RESPONSABILIDADE",
+    "s4_desc": "A Ludus Studio oferece este portfólio interativo 'como está'. Não garantimos que o dossiê permanecerá online indefinidamente ou livre de interferências místicas. A Ludus Studio não se responsabiliza por anomalias digitais, falhas de memória ou encontros folclóricos inesperados resultantes da sua investigação sobre a Belém de 1943.",
+    "s5_title": "5. ALTERAÇÕES E ATUALIZAÇÕES DO CASO",
+    "s5_desc": "Assim como os rios da Amazônia mudam seu curso, estes termos podem ser atualizados para refletir mudanças no escopo do nosso projeto, na legislação ou em regulamentos místicos. O uso continuado deste arquivo após a publicação das alterações constitui sua aceitação dos Termos de Uso revisados.",
+    "ref": "REF. DO DOCUMENTO: DB-TOU-1943-V1.0"
+  },
+  "privacy_page": {
+    "title": "POLÍTICA DE PRIVACIDADE",
+    "welcome": "Sua privacidade é de extrema importância para nós. Esta Política de Privacidade documenta como a Ludus Studio coleta, usa e protege suas informações quando você interage com este site e o dossiê digital de Detetive Boto.",
+    "s1_title": "1. AUSÊNCIA DE COLETA DE DADOS PESSOAIS",
+    "s1_desc": "Este site foi projetado puramente como uma apresentação atmosférica e portfólio do jogo Detetive Boto. Não exigimos registro de conta e não coletamos informações de identificação pessoal (como seu nome, endereço ou dados financeiros), a menos que você nos envie explicitamente uma dúvida por e-mail ou solicitação de contato.",
+    "s2_title": "2. DADOS DE SALVAMENTO NO JOGO E STEAM",
+    "s2_desc": "Ao jogar o jogo completo (por exemplo, através da Steam), arquivos de salvamento, conquistas e arquivos de configuração são processados diretamente no seu computador ou por meio dos serviços de nuvem padrão da Steam. A Ludus Studio não transmite nem armazena suas escolhas no jogo, notas de investigação ou progresso em servidores de terceiros fora do ecossistema seguro da Steam.",
+    "s3_title": "3. REGISTROS DE ACESSO TÉCNICO E ANÁLISES DA WEB",
+    "s3_desc": "Para garantir a compatibilidade e a exibição fluida de nossos recursos audiovisuais imersivos, nosso servidor pode coletar métricas técnicas básicas (como o tipo do seu navegador, tipo de dispositivo, preferência de idioma e o carimbo de data/hora do acesso). Esses metadados são usados puramente para otimizar o desempenho e evitar sobrecarga do servidor.",
+    "s4_title": "4. PROTEÇÃO DE CORRESPONDÊNCIA",
+    "s4_desc": "Se você entrar em contato conosco pelo nosso e-mail oficial (italo.freitas@ludustudio.com), seu endereço de e-mail e quaisquer detalhes da mensagem compartilhada serão usados exclusivamente para responder à sua consulta (como feedback do jogo ou kits de imprensa). Nunca compartilharemos ou venderemos suas informações de contato a anunciantes ou profissionais de marketing externos.",
+    "s5_title": "5. CONTATO E RETIFICAÇÃO",
+    "s5_desc": "Se você tiver alguma dúvida sobre nossos métodos de privacidade ou se desejar confirmar se qualquer correspondência com nosso estúdio foi eliminada com segurança, envie uma mensagem oficial para: italo.freitas@ludustudio.com.",
+    "ref": "REF. DO DOCUMENTO: DB-PP-1943-V1.0"
+  },
+  "cookies_page": {
+    "title": "POLÍTICA DE COOKIES",
+    "welcome": "Este documento descreve como usamos cookies e tecnologias de rastreamento semelhantes para garantir que sua experiência de navegação na web seja otimizada, suas preferências sejam lembradas e a narrativa geral de Detetive Boto seja apresentada com perfeição.",
+    "s1_title": "1. O QUE SÃO COOKIES?",
+    "s1_desc": "Cookies são pequenos fragmentos de dados salvos como arquivos de texto nos diretórios locais do seu navegador. Eles ajudam o site a reconhecer seu navegador em visitas subsequentes, armazenando estados visuais e garantindo que configurações locais (como seu idioma escolhido ou legendas localizadas) persistam ao recarregar a página.",
+    "s2_title": "2. COOKIES ESSENCIAIS E FUNCIONAIS",
+    "s2_desc": "Estes cookies são fundamentais para manter os mecanismos vitais do site. Por exemplo, eles registram:",
+    "s2_i1": "Suas preferências de idioma (Inglês, Português, Espanhol) através do nosso mecanismo de armazenamento local.",
+    "s2_i2": "Estados de conclusão do pré-carregador atmosférico.",
+    "s2_i3": "Recursos essenciais do navegador para garantir a renderização adequada de filtros visuais.",
+    "s2_note": "Desativar esses cookies pode fazer com que o site perca seu alinhamento visual ou volte a uma disposição padrão que comprometa o design pretendido.",
+    "s3_title": "3. AUSÊNCIA DE COOKIES DE RASTREAMENTO OU DIRECIONAMENTO",
+    "s3_desc": "Na Ludus Studio, respeitamos o seu direito a uma investigação privada. Este site não utiliza redes de rastreamento intrusivas, scripts de perfilamento ou cookies de publicidade comportamental. Não trocamos cookies com centrais de publicidade, redes sociais ou registros de vendas.",
+    "s4_title": "4. GERENCIANDO SUAS PREFERÊNCIAS",
+    "s4_desc": "A maioria dos navegadores web modernos permite inspecionar, gerenciar, rejeitar ou apagar cookies por meio de seus painéis de configurações. Se optar por desativar totalmente os cookies, você pode fazê-lo no painel de segurança do seu navegador, embora alguns recursos decorativos e configurações de tradução possam exigir redefinição manual em sua próxima visita.",
+    "ref": "REF. DO DOCUMENTO: DB-CP-1943-V1.0"
   }
 }

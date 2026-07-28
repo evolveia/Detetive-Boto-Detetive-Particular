@@ -90,14 +90,76 @@ export function Footer({
             </div>
           </div>
 
-          <div className="flex items-center space-x-4">
-            <a href="https://www.facebook.com/Ludustudio" target="_blank" rel="noreferrer" className="w-10 h-10 rounded border border-noir-brown/50 flex items-center justify-center text-noir-paper/50 hover:text-noir-gold hover:border-noir-gold transition-colors">
-              <Facebook size={18} />
-            </a>
-            <a href="https://www.instagram.com/ludustudio" target="_blank" rel="noreferrer" className="w-10 h-10 rounded border border-noir-brown/50 flex items-center justify-center text-noir-paper/50 hover:text-noir-gold hover:border-noir-gold transition-colors">
+          <div className="flex items-center space-x-3">
+            {/* Instagram */}
+            <a 
+              href="https://www.instagram.com/detective.boto/" 
+              target="_blank" 
+              rel="noreferrer" 
+              title="Instagram"
+              className="w-10 h-10 rounded border border-noir-brown/50 flex items-center justify-center text-noir-paper/50 hover:text-noir-gold hover:border-noir-gold transition-colors"
+            >
               <Instagram size={18} />
             </a>
-            <a href="https://www.linkedin.com/company/ludustudio" target="_blank" rel="noreferrer" className="w-10 h-10 rounded border border-noir-brown/50 flex items-center justify-center text-noir-paper/50 hover:text-noir-gold hover:border-noir-gold transition-colors">
+
+            {/* TikTok */}
+            <a 
+              href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.tiktok.com%2F%40detective.boto" 
+              target="_blank" 
+              rel="noreferrer" 
+              title="TikTok"
+              className="w-10 h-10 rounded border border-noir-brown/50 flex items-center justify-center text-noir-paper/50 hover:text-noir-gold hover:border-noir-gold transition-colors"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" className="w-[18px] h-[18px]">
+                <path d="M12.525 2.25a.75.75 0 0 0-.75.75v12.2a2.7 2.7 0 1 1-2.7-2.7c.306 0 .602.052.878.148a.75.75 0 1 0 .484-1.42A4.2 4.2 0 1 0 13.275 15.2V7.78a6.73 6.73 0 0 0 4.102 1.396a.75.75 0 0 0 .75-.75a.75.75 0 0 0-.75-.75a5.23 5.23 0 0 1-4.102-2.02v-2.7a.75.75 0 0 0-.75-.75z"/>
+              </svg>
+            </a>
+
+            {/* X (Twitter) */}
+            <a 
+              href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fx.com%2Fdetectiveboto" 
+              target="_blank" 
+              rel="noreferrer" 
+              title="X / Twitter"
+              className="w-10 h-10 rounded border border-noir-brown/50 flex items-center justify-center text-noir-paper/50 hover:text-noir-gold hover:border-noir-gold transition-colors"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" className="w-[16px] h-[16px]">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+
+            {/* Steam */}
+            <a 
+              href="https://store.steampowered.com/app/4874530/Detective_Boto_Belle_Memoir/" 
+              target="_blank" 
+              rel="noreferrer" 
+              title="Steam"
+              className="w-10 h-10 rounded border border-noir-brown/50 flex items-center justify-center text-noir-paper/50 hover:text-noir-gold hover:border-noir-gold transition-colors"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" className="w-[18px] h-[18px]">
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 6.628 5.373 12 12 12 6.628 0 12-5.373 12-12C24 5.373 18.628 0 12 0zm7.42 8.784l-2.028.84a4.42 4.42 0 0 0-1.745-1.425 4.39 4.39 0 0 0-1.892-.416c-1.396 0-2.673.666-3.488 1.794L6.92 7.78c1.324-1.766 3.42-2.905 5.76-2.905 2.158 0 4.1.956 5.434 2.474l1.306-.54.343.856zm-1.815 1.706a4.346 4.346 0 0 0-.585 1.54l1.83.758a6.3 6.3 0 0 1 .84-2.22l-2.085-.863v.785zM6.666 9.878l2.25 1.73a4.423 4.423 0 0 0-.175 1.157c0 1.25.5 2.385 1.304 3.204l-2.25 1.73a7.354 7.354 0 0 1-2.185-5.343 7.323 7.323 0 0 1 1.056-2.478zM15.58 18.17l-1.83-.758a4.364 4.364 0 0 1-1.75.362 4.43 4.43 0 0 1-2.618-.865l-2.25 1.73a7.37 7.37 0 0 0 4.868 1.83 7.34 7.34 0 0 0 3.58-.925v-.774l.676-1.57h-.675z"/>
+              </svg>
+            </a>
+
+            {/* Facebook */}
+            <a 
+              href="https://www.facebook.com/Ludustudio" 
+              target="_blank" 
+              rel="noreferrer" 
+              title="Facebook"
+              className="w-10 h-10 rounded border border-noir-brown/50 flex items-center justify-center text-noir-paper/50 hover:text-noir-gold hover:border-noir-gold transition-colors"
+            >
+              <Facebook size={18} />
+            </a>
+
+            {/* LinkedIn */}
+            <a 
+              href="https://www.linkedin.com/company/ludustudio" 
+              target="_blank" 
+              rel="noreferrer" 
+              title="LinkedIn"
+              className="w-10 h-10 rounded border border-noir-brown/50 flex items-center justify-center text-noir-paper/50 hover:text-noir-gold hover:border-noir-gold transition-colors"
+            >
               <Linkedin size={18} />
             </a>
           </div>

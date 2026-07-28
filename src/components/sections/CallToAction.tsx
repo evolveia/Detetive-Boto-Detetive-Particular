@@ -58,7 +58,7 @@ export function CallToAction() {
           transition={{ delay: 0.4 }}
           className="font-lora text-noir-paper/80 text-xl md:text-2xl mb-12"
         >
-          Follow the investigation into the heart of Belém.
+          {t('cta.subtext')}
         </motion.p>
 
         <motion.div 
@@ -69,7 +69,7 @@ export function CallToAction() {
           className="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-6"
         >
           <a 
-            href="https://store.steampowered.com" 
+            href="https://store.steampowered.com/app/4874530/Detective_Boto_Belle_Memoir/" 
             target="_blank" 
             rel="noreferrer"
             className="w-full sm:w-auto group relative px-12 py-5 border border-noir-pink/50 bg-noir-burgundy/80 text-white font-cinzel text-sm md:text-base tracking-[0.2em] overflow-hidden flex items-center justify-center shadow-[0_0_20px_rgba(107,46,42,0.6)]"

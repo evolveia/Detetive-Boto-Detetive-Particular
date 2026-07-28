@@ -63,7 +63,7 @@ export function Hero() {
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center space-y-4 sm:space-y-0 sm:space-x-6">
               <a 
-                href="https://store.steampowered.com" 
+                href="https://store.steampowered.com/app/4874530/Detective_Boto_Belle_Memoir/" 
                 target="_blank" 
                 rel="noreferrer"
                 className="group relative px-8 py-4 border border-noir-pink/50 bg-noir-burgundy/80 text-white font-cinzel text-sm tracking-[0.2em] overflow-hidden flex items-center shadow-[0_0_15px_rgba(107,46,42,0.6)]"

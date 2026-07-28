@@ -103,7 +103,7 @@ export function Navbar({
               </div>
 
               <a 
-                href="https://store.steampowered.com" 
+                href="https://store.steampowered.com/app/4874530/Detective_Boto_Belle_Memoir/" 
                 target="_blank" 
                 rel="noreferrer"
                 className="group relative px-6 py-2 border border-noir-gold text-noir-gold font-cinzel text-xs tracking-[0.15em] overflow-hidden flex items-center space-x-2"
@@ -165,7 +165,7 @@ export function Navbar({
             </div>
 
             <a 
-              href="https://store.steampowered.com" 
+              href="https://store.steampowered.com/app/4874530/Detective_Boto_Belle_Memoir/" 
               target="_blank" 
               rel="noreferrer"
               className="px-8 py-4 bg-noir-burgundy/80 text-white font-cinzel tracking-[0.2em] text-sm border border-noir-pink/50 hover:bg-noir-burgundy transition-colors shadow-[0_0_20px_rgba(107,46,42,0.5)] flex items-center space-x-3"

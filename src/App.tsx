@@ -50,17 +50,17 @@ export default function App() {
       setProgress(currentProgress);
 
       if (currentProgress < 20) {
-        setLoadingText("ABRINDO ARQUIVO DE CASO / OPENING CASE FILE...");
+        setLoadingText("ABRINDO ARQUIVO DE CASO...");
       } else if (currentProgress < 40) {
-        setLoadingText("COLETANDO INDÍCIOS NO VER-O-PESO / GATHERING CLUES...");
+        setLoadingText("COLETANDO INDÍCIOS NO VER-O-PESO...");
       } else if (currentProgress < 65) {
-        setLoadingText("INTERROGANDO AS SOMBRAS / QUESTIONING THE SHADOWS...");
+        setLoadingText("INTERROGANDO AS SOMBRAS...");
       } else if (currentProgress < 85) {
-        setLoadingText("REUNINDO CASO DE OUTRO MUNDO / BLENDING MYTH AND REALITY...");
+        setLoadingText("REUNINDO CASO DE OUTRO MUNDO...");
       } else if (currentProgress < 100) {
-        setLoadingText("CRUZANDO CONEXÕES DE MEMÓRIA / PARSING MEMORIES...");
+        setLoadingText("CRUZANDO CONEXÕES DE MEMÓRIA...");
       } else {
-        setLoadingText("INVESTIGAÇÃO PRONTA / CASE UNLOCKED.");
+        setLoadingText("INVESTIGAÇÃO PRONTA.");
       }
 
       if (currentProgress >= 100) {

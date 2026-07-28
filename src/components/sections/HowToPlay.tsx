@@ -85,7 +85,7 @@ export function HowToPlay() {
                 viewport={{ once: true }}
                 className="font-cinzel text-xs tracking-[0.4em] text-noir-gold uppercase block mb-3"
               >
-                {t('gameplay.title')}
+                {t('gameplay.tag')}
               </motion.span>
               
               <motion.h2 
@@ -95,7 +95,7 @@ export function HowToPlay() {
                 transition={{ delay: 0.1 }}
                 className="text-4xl md:text-5xl font-cinzel-dec font-bold text-noir-ivory mb-4 text-glow leading-tight"
               >
-                HOW YOU INVESTIGATE
+                {t('gameplay.title')}
               </motion.h2>
               
               <motion.p 
