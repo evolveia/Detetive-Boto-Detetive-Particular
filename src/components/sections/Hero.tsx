@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
-import { Play, MousePointer2 } from 'lucide-react';
-import { getDriveImageUrl, cn } from '../../lib/utils';
+import { MousePointer2 } from 'lucide-react';
+import { getDriveImageUrl, cn, STEAM_LOGO_WHITE } from '../../lib/utils';
 
 const BACKGROUNDS = [
   getDriveImageUrl('1xSxJ_lK-GPoR8J7Yhg3J3D5otE-qInL0'),
@@ -70,20 +70,10 @@ export function Hero() {
               >
                 <div className="absolute inset-0 bg-gradient-to-r from-noir-burgundy to-noir-pink opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 <span className="relative z-10 flex items-center space-x-3">
-                  <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-                    <path d="M12 0C5.373 0 0 5.373 0 12c0 6.628 5.373 12 12 12 6.628 0 12-5.373 12-12C24 5.373 18.628 0 12 0zm7.42 8.784l-2.028.84a4.42 4.42 0 0 0-1.745-1.425 4.39 4.39 0 0 0-1.892-.416c-1.396 0-2.673.666-3.488 1.794L6.92 7.78c1.324-1.766 3.42-2.905 5.76-2.905 2.158 0 4.1.956 5.434 2.474l1.306-.54.343.856zm-1.815 1.706a4.346 4.346 0 0 0-.585 1.54l1.83.758a6.3 6.3 0 0 1 .84-2.22l-2.085-.863v.785zM6.666 9.878l2.25 1.73a4.423 4.423 0 0 0-.175 1.157c0 1.25.5 2.385 1.304 3.204l-2.25 1.73a7.354 7.354 0 0 1-2.185-5.343 7.323 7.323 0 0 1 1.056-2.478zM15.58 18.17l-1.83-.758a4.364 4.364 0 0 1-1.75.362 4.43 4.43 0 0 1-2.618-.865l-2.25 1.73a7.37 7.37 0 0 0 4.868 1.83 7.34 7.34 0 0 0 3.58-.925v-.774l.676-1.57h-.675z"/>
-                  </svg>
+                  <img src={STEAM_LOGO_WHITE} alt="Steam" className="w-5 h-5 object-contain" />
                   <span>{t('hero.wishlist')}</span>
                 </span>
               </a>
-
-              <button className="group relative px-8 py-4 border border-noir-gold/50 bg-transparent text-noir-gold font-cinzel text-sm tracking-[0.2em] overflow-hidden flex items-center">
-                <div className="absolute inset-0 bg-noir-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                <span className="relative z-10 flex items-center space-x-3">
-                  <Play className="w-5 h-5" />
-                  <span>{t('hero.trailer')}</span>
-                </span>
-              </button>
             </div>
           </motion.div>
         </div>

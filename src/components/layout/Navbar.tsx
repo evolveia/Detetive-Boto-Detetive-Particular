@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { Menu, X, Globe, MonitorPlay } from 'lucide-react';
-import { cn, getDriveImageUrl, BOTO_SITE_LOGO } from '../../lib/utils';
+import { cn, getDriveImageUrl, BOTO_SITE_LOGO, STEAM_LOGO_WHITE } from '../../lib/utils';
 
 export function Navbar({ 
   currentPage = 'home', 
@@ -109,7 +109,7 @@ export function Navbar({
                 className="group relative px-6 py-2 border border-noir-gold text-noir-gold font-cinzel text-xs tracking-[0.15em] overflow-hidden flex items-center space-x-2"
               >
                 <div className="absolute inset-0 bg-noir-gold translate-y-[100%] group-hover:translate-y-0 transition-transform duration-300 ease-in-out" />
-                <MonitorPlay className="w-4 h-4 relative z-10 group-hover:text-noir-black transition-colors duration-300" />
+                <img src={STEAM_LOGO_WHITE} alt="Steam" className="w-4 h-4 object-contain relative z-10 group-hover:brightness-0 transition-all duration-300" />
                 <span className="relative z-10 group-hover:text-noir-black transition-colors duration-300">
                   {t('nav.wishlist')}
                 </span>
@@ -170,7 +170,7 @@ export function Navbar({
               rel="noreferrer"
               className="px-8 py-4 bg-noir-burgundy/80 text-white font-cinzel tracking-[0.2em] text-sm border border-noir-pink/50 hover:bg-noir-burgundy transition-colors shadow-[0_0_20px_rgba(107,46,42,0.5)] flex items-center space-x-3"
             >
-               <MonitorPlay size={18} />
+               <img src={STEAM_LOGO_WHITE} alt="Steam" className="w-5 h-5 object-contain" />
                <span>{t('nav.wishlist')}</span>
             </a>
           </motion.div>
