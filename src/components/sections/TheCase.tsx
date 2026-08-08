@@ -43,16 +43,9 @@ export function TheCase() {
               {t('case.headline')}
             </h2>
             
-            <p className="text-xl text-noir-paper/90 mb-10 font-lora max-w-md">
+            <p className="text-xl text-noir-paper/90 font-lora max-w-md">
               {t('case.description')}
             </p>
-
-            <div>
-              <button className="group relative px-8 py-4 border border-noir-burgundy/50 bg-noir-burgundy/20 text-noir-pink font-cinzel text-sm tracking-[0.2em] overflow-hidden flex items-center transition-all hover:bg-noir-burgundy/40">
-                <Search className="w-4 h-4 mr-3" />
-                <span>{t('case.button')}</span>
-              </button>
-            </div>
           </motion.div>
 
           {/* Right Investigative Board */}
