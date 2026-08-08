@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { Menu, X, Globe, MonitorPlay } from 'lucide-react';
-import { cn, getDriveImageUrl } from '../../lib/utils';
+import { cn, getDriveImageUrl, BOTO_SITE_LOGO } from '../../lib/utils';
 
 export function Navbar({ 
   currentPage = 'home', 
@@ -16,7 +16,7 @@ export function Navbar({
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   
   const LUDUS_LOGO = getDriveImageUrl('1AHOjWQQJbdWDij4XrbWNGLfUoeegEGWA');
-  const GAME_LOGO = getDriveImageUrl('1pgLYSIF1xbUsLwF2z9-ji4mOQ5Mn3fMM');
+  const GAME_LOGO = BOTO_SITE_LOGO;
 
   useEffect(() => {
     const handleScroll = () => {

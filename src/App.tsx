@@ -13,7 +13,7 @@ import { PrivacyPolicy } from './components/pages/PrivacyPolicy';
 import { CookiesPolicy } from './components/pages/CookiesPolicy';
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { getDriveImageUrl } from './lib/utils';
+import { BOTO_SITE_LOGO } from './lib/utils';
 
 export default function App() {
   const [loading, setLoading] = useState(true);
@@ -21,7 +21,7 @@ export default function App() {
   const [loadingText, setLoadingText] = useState("ABRINDO ARQUIVO DE CASO...");
   const [currentPage, setCurrentPage] = useState<'home' | 'terms' | 'privacy' | 'cookies'>('home');
 
-  const GAME_LOGO = getDriveImageUrl('1pgLYSIF1xbUsLwF2z9-ji4mOQ5Mn3fMM');
+  const GAME_LOGO = BOTO_SITE_LOGO;
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });

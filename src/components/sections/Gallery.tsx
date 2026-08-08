@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, ZoomIn } from 'lucide-react';
-import { getDriveImageUrl } from '../../lib/utils';
+import { getDriveImageUrl, BOTO_HAT_ICON } from '../../lib/utils';
 
 export function Gallery() {
   const { t } = useTranslation();
@@ -41,7 +41,7 @@ export function Gallery() {
             {t('gallery.subtitle')}
           </motion.p>
           <div className="flex justify-center mt-6">
-             <img src={getDriveImageUrl('1pgLYSIF1xbUsLwF2z9-ji4mOQ5Mn3fMM')} alt="Icon" className="w-6 h-6 opacity-60 sepia" />
+             <img src={BOTO_HAT_ICON} alt="Icon" className="w-6 h-6 opacity-80" />
           </div>
         </div>
 

@@ -1,11 +1,11 @@
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
 import { Play } from 'lucide-react';
-import { getDriveImageUrl } from '../../lib/utils';
+import { getDriveImageUrl, BOTO_SITE_LOGO } from '../../lib/utils';
 
 export function CallToAction() {
   const { t } = useTranslation();
-  const GAME_LOGO = getDriveImageUrl('1pgLYSIF1xbUsLwF2z9-ji4mOQ5Mn3fMM');
+  const GAME_LOGO = BOTO_SITE_LOGO;
   const BG = getDriveImageUrl('1Md0SlPfGn1oJxKl6dh1Nh-qh_D37sy6S'); // Cinematic BG
 
   // Break the CTA text to highlight specific words

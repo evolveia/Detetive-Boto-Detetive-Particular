@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
-import { getDriveImageUrl } from '../../lib/utils';
+import { getDriveImageUrl, BOTO_HAT_ICON } from '../../lib/utils';
 
 export function TheDetective() {
   const { t } = useTranslation();
@@ -23,7 +23,7 @@ export function TheDetective() {
           >
             <div className="flex items-center space-x-4 mb-6">
               <div className="h-px w-12 bg-noir-gold" />
-              <img src={getDriveImageUrl('1pgLYSIF1xbUsLwF2z9-ji4mOQ5Mn3fMM')} alt="Hat icon" className="w-8 h-8 opacity-50 filter grayscale contrast-200 sepia" />
+              <img src={BOTO_HAT_ICON} alt="Hat icon" className="w-8 h-8 opacity-80" />
               <div className="h-px w-12 bg-noir-gold" />
             </div>
             

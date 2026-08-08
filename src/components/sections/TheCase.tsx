@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
 import { Search } from 'lucide-react';
-import { getDriveImageUrl } from '../../lib/utils';
+import { getDriveImageUrl, BOTO_HAT_ICON } from '../../lib/utils';
 
 export function TheCase() {
   const { t } = useTranslation();
@@ -33,7 +33,7 @@ export function TheCase() {
             className="flex flex-col justify-center"
           >
             <div className="flex items-center space-x-3 mb-4">
-              <img src={getDriveImageUrl('1pgLYSIF1xbUsLwF2z9-ji4mOQ5Mn3fMM')} alt="Icon" className="w-6 h-6 opacity-60 sepia" />
+              <img src={BOTO_HAT_ICON} alt="Icon" className="w-6 h-6 opacity-80" />
               <span className="font-cinzel text-sm tracking-[0.3em] text-noir-gold uppercase">
                 {t('case.title')}
               </span>
